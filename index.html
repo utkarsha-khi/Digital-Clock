@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Date Object</title>
+    <style>
+      @font-face {
+        font-family: "Digital-Clock";
+        src: url("./digital-7/.ttf") format('truetype'); 
+        font-weight: normal; 
+        font-style: normal;  
+        font-display: swap; 
+}
+
+        .clock {
+            border: 5px solid #696969;
+            width: 300px;
+            border-radius: 10px;
+            margin: 50px auto;
+            padding: 20px 50px;
+        }
+
+        .clock-screen{
+            background-color: #b5c2ed;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+            font-family: "DigitalClock";
+            font-weight: bold;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="clock">
+        <div class="clock-screen">
+        <div id="hh">HH</div>
+        <div id=>:</div>
+        <div id="mm">MM</div>
+        <div>:</div>
+        <div id="ss">SS</div>
+    </div>
+</div>
+    <script>
+        function showCurrentTime() {
+            const hhElement = document.getElementById("hh");
+            const mmElement = document.getElementById("mm");
+            const ssElement = document.getElementById("ss");
+
+            const date = new Date();
+
+            hhElement.innerText = date.getHours();
+            mmElement.innerText = date.getMinutes();
+            ssElement.innerText = date.getSeconds();
+        }
+
+        setInterval(showCurrentTime, 1000);
+    </script>
+    
+    
+</body>
